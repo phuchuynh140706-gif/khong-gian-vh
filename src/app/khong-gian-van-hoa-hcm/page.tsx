@@ -196,12 +196,12 @@ export default function HoChiMinhSpace() {
           <Link href="/khong-gian-van-hoa-hcm/cam-nghi" className="col-span-1 md:col-span-2 group relative overflow-hidden rounded-3xl bg-blue-600 shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center justify-between hover:shadow-xl hover:-translate-y-1 transition-all duration-300 block">
             <div className="z-10 relative text-center md:text-left">
               <h3 className="text-2xl font-bold text-white mb-2 flex items-center justify-center md:justify-start gap-2">
-                <MessageSquareHeart className="w-6 h-6 text-pink-300" /> Thanh niên thế hệ Bác Hồ
+                <MessageSquareHeart className="w-6 h-6 text-pink-300" /> Bác Hồ với Thanh Niên
               </h3>
               <p className="text-blue-100 max-w-md">Viết cảm nhận, chia sẻ suy nghĩ và quyết tâm học tập làm theo lời Bác.</p>
             </div>
             <span className="mt-6 md:mt-0 z-10 px-8 py-3 bg-white group-hover:bg-pink-50 text-blue-700 rounded-full font-bold transition-colors whitespace-nowrap inline-block">
-              Gửi cảm nghĩ ngay
+              Khám Phá Ngay
             </span>
           </Link>
         </motion.div>
